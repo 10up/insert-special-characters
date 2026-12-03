@@ -4,7 +4,7 @@ Tags:              Special Characters, Character Map, Omega, character inserter,
 Stable tag:        1.1.3
 Requires at least: 6.9
 Tested up to:      7.1
-Requires PHP:      7.4
+Requires PHP:      8.2
 License:           GPLv2
 License URI:       https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
 
@@ -20,7 +20,7 @@ Development takes place in the [GitHub repository](https://github.com/10up/inser
 
 == Technical Notes ==
 
-* Requires PHP 7.4+.
+* Requires PHP 8.2+.
 * Requires [WordPress](http://wordpress.org/) 6.9+
 * Issues and Pull requests welcome in the [GitHub repository](https://github.com/10up/insert-special-characters).
 
