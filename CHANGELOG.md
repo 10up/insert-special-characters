@@ -3,6 +3,8 @@
 All notable changes to this project will be documented in this file, per [the Keep a Changelog standard](http://keepachangelog.com/).
 
 ## [Unreleased] - TBD
+### Changed
+- Bump WordPress "tested up to" version 7.2.
 
 ## [1.1.3] - 2024-11-18
 ### Changed
