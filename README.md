@@ -44,7 +44,7 @@ wp.hooks.addFilter(
 ## Requirements
 
 * PHP 8.2+
-* [WordPress](http://wordpress.org/) 6.9+
+* [WordPress](http://wordpress.org/) 7.0+
 
 ## Installation
 
