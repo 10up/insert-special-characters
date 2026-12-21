@@ -148,7 +148,7 @@ registerFormatType( type, {
 					fauxCursor.remove();
 				}
 			};
-		}, [ isPopoverActive, memoizedPopoverRef ] );
+		}, [ isPopoverActive, memoizedPopoverRef, contentRef, start ] );
 
 		const characters = applyFilters( `${ name }-characters`, Chars );
 
