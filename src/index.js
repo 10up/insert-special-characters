@@ -46,10 +46,10 @@ registerFormatType( type, {
 	/**
 	 * The `edit` function is called when the Character Map is selected.
 	 *
-	 * @param {Object}      props            Props object.
-	 * @param {boolean}     props.value      State of popover.
-	 * @param {Function}    props.onChange   Event handler to detect range selection.
-	 * @param {HTMLElement} props.contentRef The editable element.
+	 * @param {Object}                  props            Props object.
+	 * @param {Object}                  props.value      The rich-text value: text, formats and selection.
+	 * @param {(value: Object) => void} props.onChange   Replaces the rich-text value.
+	 * @param {Object}                  props.contentRef Ref to the editable element.
 	 */
 	edit: function Edit( { value, onChange, contentRef } ) {
 		const [ isPopoverActive, setIsPopoverActive ] = useState( false );
