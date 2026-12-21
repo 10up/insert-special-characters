@@ -1,29 +1,36 @@
 {
-    "name": "10up/insert-special-characters",
-    "description": "A Special Character inserter for the WordPress block editor (Gutenberg).",
-    "type": "wordpress-plugin",
-	"homepage": "https://github.com/10up/insert-special-characters",
-	"license": "GPL-2.0-only",
-    "authors": [
-        {
-            "name": "10up",
-            "email": "opensource@10up.com"
-        }
-    ],
-    "minimum-stability": "dev",
-    "prefer-stable": true,
-    "require-dev": {
-        "10up/phpcs-composer": "^3.0",
-        "phpunit/phpunit": "^9.6",
-        "yoast/phpunit-polyfills": "^4.0",
-        "wp-phpunit/wp-phpunit": "^7.1"
-    },
-    "config": {
-        "allow-plugins": {
-            "dealerdirect/phpcodesniffer-composer-installer": true
-        },
-        "platform": {
-            "php": "8.2"
-        }
+  "name": "10up/insert-special-characters",
+  "description": "A Special Character inserter for the WordPress block editor (Gutenberg).",
+  "type": "wordpress-plugin",
+  "homepage": "https://github.com/10up/insert-special-characters",
+  "license": "GPL-2.0-only",
+  "authors": [
+    {
+      "name": "10up",
+      "email": "opensource@10up.com"
     }
+  ],
+  "require-dev": {
+    "automattic/vipwpcs": "^3.1",
+    "dealerdirect/phpcodesniffer-composer-installer": "^1.2",
+    "phpcompatibility/phpcompatibility-wp": "^3.0.0-alpha3",
+    "phpunit/phpunit": "^9.6",
+    "wp-coding-standards/wpcs": "^3.4",
+    "wp-phpunit/wp-phpunit": "^7.1",
+    "yoast/phpunit-polyfills": "^4.0"
+  },
+  "scripts": {
+    "format": "phpcbf --standard=phpcs.xml.dist",
+    "lint": "phpcs --standard=phpcs.xml.dist"
+  },
+  "config": {
+    "allow-plugins": {
+      "dealerdirect/phpcodesniffer-composer-installer": true
+    },
+    "platform": {
+      "php": "8.2"
+    }
+  },
+  "minimum-stability": "dev",
+  "prefer-stable": true
 }
