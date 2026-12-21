@@ -11,17 +11,21 @@ $grid-border-color: #c8c8c8;
 }
 
 @keyframes caret-blink {
-	from, to {
+
+	from,
+	to {
 		border-color: black;
 	}
+
 	50% {
 		border-color: transparent;
 	}
 }
 
 .character-map-popover {
+
 	.components-popover__content {
-		border: 1px solid #1e1e1e
+		border: 1px solid #1e1e1e;
 	}
 
 	ul {
@@ -30,6 +34,7 @@ $grid-border-color: #c8c8c8;
 }
 
 .charMap {
+
 	&--filter {
 		display: inline-flex;
 		align-items: center;
@@ -61,6 +66,7 @@ $grid-border-color: #c8c8c8;
 	}
 
 	&--category-menu-item {
+
 		&.active {
 
 			button {
@@ -161,7 +167,7 @@ $grid-border-color: #c8c8c8;
 				height: 28px;
 				border: none;
 				box-shadow: none;
-				background-color: rgba(0,0,0,0);
+				background-color: rgba(0, 0, 0, 0);
 				cursor: pointer;
 				font-size: 18px !important;
 			}
