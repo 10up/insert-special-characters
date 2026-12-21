@@ -20,6 +20,11 @@ parameters:
 		tmpDir: tests/_output/phpstan
 		bootstrapFiles:
 				- insert-special-characters.php
+		# The bootstrap runs the main file against the WordPress stubs, where plugin_dir_path() and
+		# plugin_dir_url() return nothing usable, so the constants would otherwise be ''.
+		dynamicConstantNames:
+			ISC_PLUGIN_PATH: string
+			ISC_PLUGIN_URL: string
 		paths:
 				- insert-special-characters.php
 				- inc/
