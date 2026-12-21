@@ -7,6 +7,10 @@
 
 namespace InsertSpecialCharacters;
 
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
 /**
  * Registers JS and CSS assets.
  *
