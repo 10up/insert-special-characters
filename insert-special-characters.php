@@ -67,8 +67,4 @@ if ( ! site_meets_php_requirements() ) {
 	return;
 }
 
-if ( ! site_meets_php_requirements() ) {
-	return;
-}
-
 require_once __DIR__ . '/inc/plugin.php';
