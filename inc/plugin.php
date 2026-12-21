@@ -11,13 +11,11 @@ namespace InsertSpecialCharacters;
  * Registers JS and CSS assets.
  */
 function register_assets() {
-	$asset_data_file = trailingslashit( ISC_PLUGIN_PATH ) . 'build/index.asset.php';
-
-	if ( ! file_exists( $asset_data_file ) ) {
+	if ( ! file_exists( ISC_PLUGIN_PATH . 'build/index.asset.php' ) ) {
 		return;
 	}
 
-	$script_data = include $asset_data_file;
+	$script_data = include ISC_PLUGIN_PATH . 'build/index.asset.php';
 
 	wp_register_script(
 		'insert-special-characters',
@@ -146,13 +144,11 @@ function load_admin_scripts( $hook ) {
 		return;
 	}
 
-	$asset_data_file = trailingslashit( ISC_PLUGIN_PATH ) . 'build/admin.asset.php';
-
-	if ( ! file_exists( $asset_data_file ) ) {
+	if ( ! file_exists( ISC_PLUGIN_PATH . 'build/admin.asset.php' ) ) {
 		return;
 	}
 
-	$script_data = include $asset_data_file;
+	$script_data = include ISC_PLUGIN_PATH . 'build/admin.asset.php';
 
 	wp_enqueue_script(
 		'insert-special-characters-admin-js',

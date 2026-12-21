@@ -14,7 +14,7 @@ $grid-border-color: #c8c8c8;
 
 	from,
 	to {
-		border-color: black;
+		border-color: #000;
 	}
 
 	50% {
@@ -65,25 +65,9 @@ $grid-border-color: #c8c8c8;
 		margin-right: 6px !important;
 	}
 
-	&--category-menu-item {
-
-		&.active {
-
-			button {
-				background-color: var(--wp-admin-theme-color);
-				color: #fff;
-			}
-		}
-
-		button {
-			padding: 0.25rem;
-
-			&:hover {
-				text-decoration: underline;
-			}
-		}
-	}
-
+	// Selectors that end in the same element are ordered by ascending
+	// specificity, so the menu, grid and palette rules are interleaved.
+	// They match different elements, so the order doesn't change the cascade.
 	&--last-used-palette {
 		display: flex;
 		margin: 0 !important;
@@ -92,21 +76,10 @@ $grid-border-color: #c8c8c8;
 		li {
 			margin-bottom: 0;
 		}
+	}
 
-		.charMap--category.active {
-			display: flex;
-			border: 0;
-			margin-bottom: 0;
-			border-top: 1px solid $grid-border-color;
-			border-left: 1px solid $grid-border-color;
-
-			li {
-				border: none;
-				margin: 0;
-				border-bottom: 1px solid $grid-border-color;
-				border-right: 1px solid $grid-border-color;
-			}
-		}
+	&--category-menu-item button {
+		padding: 0.25rem;
 	}
 
 	&--category-menu {
@@ -150,18 +123,6 @@ $grid-border-color: #c8c8c8;
 			border-right: 1px solid $grid-border-color;
 			border-bottom: 1px solid $grid-border-color;
 
-			&:nth-child(16n) {
-				border-right: none;
-			}
-
-			&:hover {
-				background-color: var(--wp-admin-theme-color);
-
-				button {
-					color: #fff;
-				}
-			}
-
 			button {
 				width: 28px;
 				height: 28px;
@@ -171,6 +132,45 @@ $grid-border-color: #c8c8c8;
 				cursor: pointer;
 				font-size: 18px !important;
 			}
+
+			&:nth-child(16n) {
+				border-right: none;
+			}
+
+			&:hover {
+				background-color: var(--wp-admin-theme-color);
+			}
+		}
+	}
+
+	&--category-menu-item {
+
+		button:hover {
+			text-decoration: underline;
+		}
+
+		&.active button {
+			background-color: var(--wp-admin-theme-color);
+			color: #fff;
+		}
+	}
+
+	&--category li:hover button {
+		color: #fff;
+	}
+
+	&--last-used-palette .charMap--category.active {
+		display: flex;
+		border: 0;
+		margin-bottom: 0;
+		border-top: 1px solid $grid-border-color;
+		border-left: 1px solid $grid-border-color;
+
+		li {
+			border: none;
+			margin: 0;
+			border-bottom: 1px solid $grid-border-color;
+			border-right: 1px solid $grid-border-color;
 		}
 	}
 }

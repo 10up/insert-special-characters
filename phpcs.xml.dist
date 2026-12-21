@@ -108,6 +108,7 @@
 			<property name="prefixes" type="array">
 				<element value="InsertSpecialCharacters" /><!-- Namespace -->
 				<element value="tenup_isc" /><!-- Constant, function, hook and variable prefix -->
+				<element value="ISC_PLUGIN" /><!-- The public ISC_PLUGIN_PATH and ISC_PLUGIN_URL constants -->
 			</property>
 		</properties>
 	</rule>
