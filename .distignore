@@ -3,35 +3,29 @@
 /.github
 /.wordpress-org
 /artifacts
-/assets
 /node_modules
 /release
-/src
 /tests
-/bin
 
 # Files
-.distignore
-.DS_Store
-eslint.config.js
-.gitignore
-.nvmrc
-.wordpress-version-checker.json
-.wp-env.json
-.wp-env.override.json
-.wp-env.test.json
-.wp-env.test.override.json
+.*
 CHANGELOG.md
 CODE_OF_CONDUCT.md
 composer.json
 composer.lock
 CONTRIBUTING.md
 CREDITS.md
+eslint.config.mjs
 LICENSE.md
 package-lock.json
 package.json
+phpcs.xml.dist
+phpstan.neon.dist
 phpunit.xml.dist
-phpcs.xml
 README.md
 webpack.config.js
-wpacceptance.json
+
+# Plugin-specific: the JS and SCSS sources (the build writes build/), and Composer's
+# vendor/, which holds only dev tools.
+/src
+/vendor

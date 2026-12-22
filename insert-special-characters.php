@@ -17,6 +17,10 @@
 
 namespace InsertSpecialCharacters;
 
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
 define( 'ISC_PLUGIN_PATH', plugin_dir_path( __FILE__ ) );
 define( 'ISC_PLUGIN_URL', plugin_dir_url( __FILE__ ) );
 
@@ -64,10 +68,6 @@ if ( ! site_meets_php_requirements() ) {
 			<?php
 		}
 	);
-	return;
-}
-
-if ( ! site_meets_php_requirements() ) {
 	return;
 }
 

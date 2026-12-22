@@ -7,17 +7,21 @@
 
 namespace InsertSpecialCharacters;
 
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
 /**
  * Registers JS and CSS assets.
+ *
+ * @return void
  */
 function register_assets() {
-	$asset_data_file = trailingslashit( ISC_PLUGIN_PATH ) . 'build/index.asset.php';
-
-	if ( ! file_exists( $asset_data_file ) ) {
+	if ( ! file_exists( ISC_PLUGIN_PATH . 'build/index.asset.php' ) ) {
 		return;
 	}
 
-	$script_data = include $asset_data_file;
+	$script_data = include ISC_PLUGIN_PATH . 'build/index.asset.php';
 
 	wp_register_script(
 		'insert-special-characters',
@@ -42,6 +46,8 @@ add_action( 'init', __NAMESPACE__ . '\register_assets' );
 
 /**
  * Enqueue the admin JavaScript assets.
+ *
+ * @return void
  */
 function gcm_block_enqueue_scripts() {
 
@@ -65,6 +71,8 @@ add_action( 'enqueue_block_editor_assets', __NAMESPACE__ . '\gcm_block_enqueue_s
 
 /**
  * Registers settings fields.
+ *
+ * @return void
  */
 function register_settings_fields() {
 	register_setting(
@@ -80,7 +88,7 @@ function register_settings_fields() {
 	add_settings_section(
 		'tenup_isc_writing_section',
 		esc_html__( 'Insert Special Characters', 'insert-special-characters' ),
-		null,
+		'__return_false',
 		'writing'
 	);
 
@@ -99,6 +107,8 @@ add_action( 'admin_init', __NAMESPACE__ . '\register_settings_fields' );
 
 /**
  * Renders settings fields.
+ *
+ * @return void
  */
 function render_isc_writing_setting() {
 	$option = get_most_used_palette_setting();
@@ -140,19 +150,19 @@ function get_most_used_palette_setting() {
  * Loads admin scripts.
  *
  * @param string $hook The current admin page.
+ *
+ * @return void
  */
 function load_admin_scripts( $hook ) {
 	if ( 'options-writing.php' !== $hook ) {
 		return;
 	}
 
-	$asset_data_file = trailingslashit( ISC_PLUGIN_PATH ) . 'build/admin.asset.php';
-
-	if ( ! file_exists( $asset_data_file ) ) {
+	if ( ! file_exists( ISC_PLUGIN_PATH . 'build/admin.asset.php' ) ) {
 		return;
 	}
 
-	$script_data = include $asset_data_file;
+	$script_data = include ISC_PLUGIN_PATH . 'build/admin.asset.php';
 
 	wp_enqueue_script(
 		'insert-special-characters-admin-js',

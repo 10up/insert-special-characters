@@ -1,11 +1,23 @@
-/build
-/vendor
-/node_modules
+# Dependencies
+/node_modules/
+/vendor/
 
-.DS_Store
+# Build output
+/build/
+
+# Release packages
+/release/
+/insert-special-characters.zip
+
+# Test output
+/artifacts/
+/tests/_output/*
+!/tests/_output/.gitkeep
+.phpunit.result.cache
+
+# Local overrides
 .wp-env.override.json
 .wp-env.test.override.json
-/release
 
-/artifacts
-tests/.phpunit.result.cache
+# OS files
+.DS_Store
