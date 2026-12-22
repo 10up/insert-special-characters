@@ -1,10 +1,8 @@
 === Insert Special Characters ===
 Contributors:      10up, adamsilverstein, johnwatkins0, jeffpaul
 Tags:              Special Characters, Character Map, Omega, character inserter, symbols
-Stable tag:        1.1.3
-Requires at least: 7.0
 Tested up to:      7.2
-Requires PHP:      8.2
+Stable tag:        1.1.3
 License:           GPLv2
 License URI:       https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
 
@@ -20,8 +18,6 @@ Development takes place in the [GitHub repository](https://github.com/10up/inser
 
 == Technical Notes ==
 
-* Requires PHP 8.2+.
-* Requires [WordPress](http://wordpress.org/) 7.0+
 * Issues and Pull requests welcome in the [GitHub repository](https://github.com/10up/insert-special-characters).
 
 == Installation ==
