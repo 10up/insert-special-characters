@@ -41,11 +41,6 @@ wp.hooks.addFilter(
 );
 ```
 
-## Requirements
-
-* PHP 8.2+
-* [WordPress](http://wordpress.org/) 7.0+
-
 ## Installation
 
 1. Install the plugin via the plugin installer, either by searching for it or uploading a .zip file.
